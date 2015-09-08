@@ -7,7 +7,7 @@ To use [React](http://facebook.github.io/react/) and [Carbon](https://github.com
 ## Installing Node.js
 
 * Download and install the Node package from [https://nodejs.org/](https://nodejs.org/). This will also install npm.
-* *Optional:* If you are getting permission issues when you install modules using npm, you may need to change the permission of your npm directory. Run the following the resolve this issue:
+* *Optional:* If you are getting permission issues when you install modules using npm, you may need to change the permission of your npm directory. Follow instruction on [npm's website](https://docs.npmjs.com/getting-started/fixing-npm-permissions), we have also found that running the following can resolve the issue:
 
 ```bash
 sudo chown -R $(whoami) ~/.npm
