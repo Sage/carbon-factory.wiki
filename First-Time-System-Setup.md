@@ -1,4 +1,4 @@
-To use React and Carbon with your local environment, you will need the following installed:
+To use [React](http://facebook.github.io/react/) and [Carbon](https://github.com/sage/carbon) with your local environment, you will need the following installed:
 
 * Node.js
 * Gulp.js
