@@ -1,8 +1,8 @@
 To use [React](http://facebook.github.io/react/) and [Carbon](https://github.com/sage/carbon) with your local environment, you will need the following installed:
 
-* Node.js
-* Gulp.js
-* Carbon CLI
+* [Node.js](https://nodejs.org/)
+* [Gulp.js](http://gulpjs.com/)
+* [Carbon CLI](https://github.com/sage/carbon-factory)
 
 ## Installing Node.js
 
