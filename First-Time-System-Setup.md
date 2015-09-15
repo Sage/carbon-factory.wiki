@@ -6,7 +6,7 @@ To use [React](http://facebook.github.io/react/) and [Carbon](https://github.com
 
 ## Installing Node.js
 
-* Currently we support Node v0.12.7. Download and install the Node package from [https://nodejs.org/en/blog/release/v0.12.7/](https://nodejs.org/). This will also install npm.
+* Currently we support Node v0.12.7. Download and install the Node package from [https://nodejs.org/en/blog/release/v0.12.7/](https://nodejs.org/en/blog/release/v0.12.7/). This will also install npm.
 * *Optional:* If you are getting permission issues when you install modules using npm, you may need to change the permission of your npm directory. Follow the instructions on [npm's website](https://docs.npmjs.com/getting-started/fixing-npm-permissions).
 
 ## Installing Gulp.js
