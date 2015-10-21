@@ -2,6 +2,7 @@ To use [React](http://facebook.github.io/react/) and [Carbon](https://github.com
 
 * [Node.js](https://nodejs.org/)
 * [Gulp.js](http://gulpjs.com/)
+* [Babel](https://babeljs.io/)
 * [Carbon CLI](https://github.com/sage/carbon-factory)
 
 ## Installing Node.js
@@ -15,6 +16,14 @@ To use [React](http://facebook.github.io/react/) and [Carbon](https://github.com
 
 ```bash
 npm install --g gulp
+```
+
+## Installing Babel
+
+* You should be able to install [Babel](https://babeljs.io/) using npm:
+
+```bash
+npm install --g babel
 ```
 
 ## Installing Carbon CLI
