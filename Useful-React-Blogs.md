@@ -16,6 +16,9 @@ Redux:
 Flux:
 * http://stackoverflow.com/questions/27109652/why-do-flux-architecture-examples-use-constants-for-action-types-instead-of-stri
 
+JSX:
+*  https://medium.com/@housecor/react-s-jsx-the-other-side-of-the-coin-2ace7ab62b98#.cyn8ft4go
+
 Higher Order Components / Mixins / Extendable Classes:
 * https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.cafhxkm8k
 * https://gist.github.com/aldendaniels/5d94ecdbff89295f4cd6 - alternatives to HOC
