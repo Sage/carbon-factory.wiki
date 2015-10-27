@@ -27,8 +27,23 @@ Best Practices:
 * https://github.com/airbnb/javascript/tree/master/react
 * https://github.com/planningcenter/react-patterns
 
+CSS:
+* http://csswizardry.com/ - great blog covering how to write css across large applications
+* https://css-tricks.com/ - brilliant source of info (on properties, selectors etc.) and also cutting edge techniques
+* http://cssguidelin.es/ - potential style guide for css authorship
+* http://www.smashingmagazine.com/2012/04/a-new-front-end-methodology-bem/ - BEM guide, we're interested in the modular css part
+* https://github.com/keithjgrant/Taming-CSS - still under construction, but I think this is going to be excellent on completion for really learning CSS
+
+Tutorials:
+* http://buildwithreact.com/ - basic React tutorial
+* http://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/ - in depth React tutorial
+
 Guide for Rails Devs:
 * https://www.airpair.com/reactjs/posts/reactjs-a-guide-for-rails-developers
 
 Charting Tools:
 * https://github.com/kimmobrunfeldt/progressbar.js
+
+Interesting Perspectives:
+* http://www.letscodejavascript.com/v3/blog/2014/09/react_review
+* http://keithjgrant.com/posts/against-css-in-js.html
