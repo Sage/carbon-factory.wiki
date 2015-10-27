@@ -1,0 +1,31 @@
+Collect useful articles/blog posts on React here to share with people later:
+
+Who uses React:
+* https://github.com/facebook/react/wiki/Sites-Using-React
+
+BBC Case:
+* http://www.bbc.co.uk/blogs/internet/entries/47a96d23-ae04-444e-808f-678e6809765d
+
+Performance:
+* https://joreteg.com/blog/viability-of-js-frameworks-on-mobile
+
+Redux:
+* https://blog.andyet.com/2015/08/06/what-the-flux-lets-redux
+* https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6#.d6sofqhoy
+
+Flux:
+* http://stackoverflow.com/questions/27109652/why-do-flux-architecture-examples-use-constants-for-action-types-instead-of-stri
+
+Higher Order Components / Mixins / Extendable Classes:
+* https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.cafhxkm8k
+* https://gist.github.com/aldendaniels/5d94ecdbff89295f4cd6 - alternatives to HOC
+
+Best Practices:
+* https://github.com/airbnb/javascript/tree/master/react
+* https://github.com/planningcenter/react-patterns
+
+Guide for Rails Devs:
+* https://www.airpair.com/reactjs/posts/reactjs-a-guide-for-rails-developers
+
+Charting Tools:
+* https://github.com/kimmobrunfeldt/progressbar.js
