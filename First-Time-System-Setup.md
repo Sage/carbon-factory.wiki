@@ -20,10 +20,10 @@ npm install --g gulp
 
 ## Installing Babel
 
-* You should be able to install [Babel](https://babeljs.io/) using npm:
+* You should be able to install [Babel](https://babeljs.io/) using npm. Note: we currently support Babel 5:
 
 ```bash
-npm install --g babel
+npm install --g babel@5.6.1
 ```
 
 ## Installing Carbon CLI
