@@ -12,6 +12,7 @@ Performance:
 Redux:
 * https://blog.andyet.com/2015/08/06/what-the-flux-lets-redux
 * https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6#.d6sofqhoy
+* https://github.com/xgrommx/awesome-redux
 
 Flux:
 * http://stackoverflow.com/questions/27109652/why-do-flux-architecture-examples-use-constants-for-action-types-instead-of-stri
