@@ -14,6 +14,9 @@ Redux:
 * https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6#.d6sofqhoy
 * https://github.com/xgrommx/awesome-redux
 * http://stackoverflow.com/questions/32461229/why-use-redux-over-facebook-flux
+* https://github.com/rackt/redux/issues/37
+* https://github.com/rackt/redux/issues/350
+* http://stackoverflow.com/questions/32968016/how-to-dynamically-load-reducers-for-code-splitting-in-a-redux-application
 
 Flux:
 * http://stackoverflow.com/questions/27109652/why-do-flux-architecture-examples-use-constants-for-action-types-instead-of-stri
