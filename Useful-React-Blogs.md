@@ -33,6 +33,9 @@ Best Practices:
 * https://github.com/airbnb/javascript/tree/master/react
 * https://github.com/planningcenter/react-patterns
 
+Testing:
+* http://reactkungfu.com/2015/07/approaches-to-testing-react-components-an-overview/
+
 CSS:
 * http://csswizardry.com/ - great blog covering how to write css across large applications
 * https://css-tricks.com/ - brilliant source of info (on properties, selectors etc.) and also cutting edge techniques
