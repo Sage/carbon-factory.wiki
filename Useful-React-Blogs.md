@@ -34,6 +34,7 @@ Best Practices:
 * https://github.com/planningcenter/react-patterns
 
 Testing:
+* https://facebook.github.io/react/docs/test-utils.html
 * http://reactkungfu.com/2015/07/approaches-to-testing-react-components-an-overview/
 
 CSS:
