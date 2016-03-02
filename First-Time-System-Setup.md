@@ -1,1 +1,0 @@
-This has moved to https://github.com/Sage/carbon-factory/blob/master/docs/first-time-installation.md
