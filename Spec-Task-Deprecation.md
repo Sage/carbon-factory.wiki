@@ -1,4 +1,4 @@
-The gulp task for running specs has been removed. In Carbon Factory version 2 we switched from using Karma to using Jest. Jest requires a lot less configuration, so the spec task we provided ended up being nothing more than a shallow interface with the Jest CLI. Instead we can rely solely on the Jest CLI directly.
+In Carbon Factory version 2 we switched from using Karma to using Jest. Jest requires a lot less configuration, so the spec task we provided ended up being nothing more than a shallow interface with the Jest CLI. Instead we can rely solely on the Jest CLI directly.
 
 Carbon Factory will still manage versions and provide a base Jest config to inherit from. It will also still provide a Lint task, to accommodate for error thresholds - however this will be deprecated and removed in the next version of Carbon Factory and instead you should look to use ESLint directly.
 
